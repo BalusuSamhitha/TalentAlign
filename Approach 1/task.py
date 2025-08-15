@@ -14,7 +14,7 @@ nltk.download('stopwords')
 STOP_WORDS = set(stopwords.words('english'))
 
 # OpenAI setup
-client = OpenAI(api_key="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")  # Insert your API key
+client = OpenAI(api_key="Your API KEY")  # Insert your API key
 
 # ========== FUNCTIONS ==========
 
@@ -403,4 +403,5 @@ if st.session_state.start_match:
     
     st.subheader("📥 Download Match Report")
     pdf_bytes = generate_pdf_report(scores, gaps)
+
     st.download_button("📄 Download Report as PDF", data=pdf_bytes, file_name="match_report.pdf", mime="application/pdf")
