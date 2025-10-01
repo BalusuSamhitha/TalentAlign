@@ -124,6 +124,3 @@ flask run
 # Run frontend
 npm run dev
 
-
-
-Do you want me to also generate this as a **downloadable README.md file** like I did for ReliefConnect?
